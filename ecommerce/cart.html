@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Summary</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- bs js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>  
+
+    <div class="cart-container mt-5">
+        <h2>Cart summary</h2>
+
+        <!-- Cart Items -->
+        <div class="cart-item">
+            <img src="./images/Watch.jpg" alt="Chair">
+            <div class="item-details">
+                <p>1x Casio AE1200 Part 3: Kranio Designs Case</p>
+            </div>
+            <p class="item-price">$50.00</p>
+        </div>
+
+
+        <!-- Discount Box -->
+        <div class="discount-box">
+            <input type="text" placeholder="Discount">
+            <button>Apply</button>
+        </div>
+
+        <!-- Summary -->
+        <div class="summary">
+            <!-- <div class="summary-row">
+                <span>Tax</span>
+                <span>$10.00</span>
+            </div> -->
+            <div class="summary-row">
+                <span>Discount</span>
+                <span>- $25.00</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total</span>
+                <span>$25.00</span>
+            </div>
+        </div>
+
+        <!-- Checkout Button -->
+        <button class="btn btn-outline-dark">Checkout</button>
+
+        <!-- Footer -->
+        <p class="footer-text">
+            Your payment is securely encrypted, credit card information is never stored.
+            By proceeding, you agree to our <a href="#">terms</a>. <a href="#">Privacy policy</a>
+        </p>
+    </div>
+
+</body>
+
+</html>
